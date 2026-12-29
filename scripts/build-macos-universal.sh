@@ -41,6 +41,21 @@ lipo -create \
 
 chmod +x "${APP_BUNDLE}/Contents/MacOS/sidebridge"
 
+echo "==> Generating AppIcon.icns from assets/logo-512.png..."
+ICONSET="${DIST_DIR}/AppIcon.iconset"
+mkdir -p "${ICONSET}"
+for sz in 16 32 128 256 512; do
+  sips -z ${sz} ${sz} "${ROOT_DIR}/assets/logo-512.png" --out "${ICONSET}/icon_${sz}x${sz}.png" >/dev/null
+  sz2=$((sz * 2))
+  if [[ ${sz2} -le 512 ]]; then
+    sips -z ${sz2} ${sz2} "${ROOT_DIR}/assets/logo-512.png" --out "${ICONSET}/icon_${sz}x${sz}@2x.png" >/dev/null
+  else
+    cp "${ROOT_DIR}/assets/logo-512.png" "${ICONSET}/icon_${sz}x${sz}@2x.png"
+  fi
+done
+iconutil -c icns "${ICONSET}" -o "${APP_BUNDLE}/Contents/Resources/AppIcon.icns"
+rm -rf "${ICONSET}"
+
 cat > "${APP_BUNDLE}/Contents/Info.plist" <<EOF
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -50,6 +65,8 @@ cat > "${APP_BUNDLE}/Contents/Info.plist" <<EOF
   <string>en</string>
   <key>CFBundleExecutable</key>
   <string>sidebridge</string>
+  <key>CFBundleIconFile</key>
+  <string>AppIcon</string>
   <key>CFBundleIdentifier</key>
   <string>${BUNDLE_ID}</string>
   <key>CFBundleInfoDictionaryVersion</key>
