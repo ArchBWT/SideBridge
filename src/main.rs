@@ -80,7 +80,8 @@ mod tests {
     #[test]
     fn overview_edge_selection_updates_state() {
         let mut h = Harness::with(Setup::new().size(980, 640), SideBridgeApp::for_test());
-        assert_eq!(h.app.edge_selection, Edge::Left);
+        h.click(Role::Button, "Top");
+        assert_eq!(h.app.edge_selection, Edge::Top);
         h.click(Role::Button, "Right");
         assert_eq!(h.app.edge_selection, Edge::Right);
     }
