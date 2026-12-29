@@ -12,7 +12,7 @@ permissions:
 jobs:
   macos-universal:
     name: macOS Universal (ARM64 + Intel x86_64)
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
@@ -56,7 +56,7 @@ jobs:
 
   publish-release:
     name: Publish GitHub Release
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
     needs: [macos-universal, linux-x86_64]
     runs-on: ubuntu-latest
     steps:
@@ -66,6 +66,7 @@ jobs:
       - name: Attach release assets
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || 'v0.1.0' }}
           files: |
             artifacts/SideBridge-macos-universal/*.dmg
             artifacts/SideBridge-linux-x86_64/*.tar.gz
