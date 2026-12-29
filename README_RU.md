@@ -11,11 +11,6 @@
   </picture>
 </a>
 
-<div align="center">
-  <br/>
-  <img src="assets/banner.png" alt="SideBridge made by TalArc Banner" width="100%"/>
-</div>
-
 <h1 align="center">SideBridge — made by TalArc</h1>
 
 <p align="center"><i>Одна клавиатура, один трекпад, общий буфер обмена для файлов и папок и единый Touch Bar для macOS и Arch Linux (Hyprland).</i></p>
