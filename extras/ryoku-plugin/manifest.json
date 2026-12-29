@@ -3,7 +3,7 @@
   "name": "SideBridge",
   "version": "0.1.0",
   "author": "TalArc <talarc@local>",
-  "description": "SideBridge made by TalArc — top bar launcher and live status panel.",
+  "description": "SideBridge — top bar launcher and live status panel.",
   "license": "MIT",
   "official": false,
   "hosts": [

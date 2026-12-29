@@ -141,7 +141,7 @@ impl App for SideBridgeApp {
                             } else {
                                 ui.heading("SideBridge");
                             }
-                            ui.text("SideBridge · made by TalArc").text_sm();
+                            ui.text("SideBridge").text_sm();
                             ui.text(self.snapshot.platform_name).text_sm().muted();
                         });
 

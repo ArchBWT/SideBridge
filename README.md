@@ -11,7 +11,7 @@
   </picture>
 </a>
 
-<h1 align="center">SideBridge — made by TalArc</h1>
+<h1 align="center">SideBridge</h1>
 
 <p align="center"><i>One keyboard, one trackpad, one clipboard, and one Touch Bar across macOS and Arch Linux (Hyprland).</i></p>
 

@@ -45,22 +45,12 @@ Item {
                 mipmap: true
             }
 
-            Column {
+            Text {
                 anchors.verticalCenter: parent.verticalCenter
-                spacing: 1 * root.s
-
-                Text {
-                    text: "SideBridge"
-                    color: Theme.bright
-                    font.pixelSize: 13 * root.s
-                    font.weight: Font.DemiBold
-                }
-
-                Text {
-                    text: "made by TalArc"
-                    color: Theme.dim
-                    font.pixelSize: 10 * root.s
-                }
+                text: "SideBridge"
+                color: Theme.bright
+                font.pixelSize: 13 * root.s
+                font.weight: Font.DemiBold
             }
         }
 

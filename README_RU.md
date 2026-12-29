@@ -11,7 +11,7 @@
   </picture>
 </a>
 
-<h1 align="center">SideBridge — made by TalArc</h1>
+<h1 align="center">SideBridge</h1>
 
 <p align="center"><i>Одна клавиатура, один трекпад, общий буфер обмена для файлов и папок и единый Touch Bar для macOS и Arch Linux (Hyprland).</i></p>
 

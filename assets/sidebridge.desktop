@@ -2,7 +2,7 @@
 Type=Application
 Name=SideBridge
 GenericName=Mac & Arch KVM Companion
-Comment=SideBridge made by TalArc — MacBook & Arch KVM, layout, clipboard, and Touch Bar
+Comment=SideBridge — MacBook & Arch KVM, layout, clipboard, and Touch Bar
 Exec=/home/smith/.local/bin/sidebridge
 Icon=computer
 Terminal=false

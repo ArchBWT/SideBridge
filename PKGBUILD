@@ -2,7 +2,7 @@
 pkgname=sidebridge
 pkgver=0.1.0
 pkgrel=1
-pkgdesc="SideBridge made by TalArc — cross-platform companion pairing macOS and Arch Linux (Hyprland) over LAN"
+pkgdesc="SideBridge — cross-platform companion pairing macOS and Arch Linux (Hyprland) over LAN"
 arch=('x86_64')
 url="https://github.com/ArchBWT/SideBridge"
 license=('MIT')

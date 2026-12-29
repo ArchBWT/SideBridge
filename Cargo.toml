@@ -2,7 +2,7 @@
 name = "sidebridge"
 version = "0.1.0"
 edition = "2024"
-description = "SideBridge made by TalArc — native companion pairing macOS and Arch Linux (Hyprland) over LAN"
+description = "SideBridge — native companion pairing macOS and Arch Linux (Hyprland) over LAN"
 repository = "https://github.com/ArchBWT/SideBridge"
 license = "MIT"
 
