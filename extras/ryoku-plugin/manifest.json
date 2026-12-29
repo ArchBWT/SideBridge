@@ -1,0 +1,47 @@
+{
+  "id": "sidebridge",
+  "name": "SideBridge",
+  "version": "0.1.0",
+  "author": "TalArc <talarc@local>",
+  "description": "SideBridge made by TalArc — top bar launcher and live status panel.",
+  "license": "MIT",
+  "official": false,
+  "hosts": [
+    "topbarGlyph"
+  ],
+  "entryPoints": {
+    "main": "service/Main.qml",
+    "content": "content/Widget.qml",
+    "panel": "content/Panel.qml"
+  },
+  "panel": {
+    "width": 260
+  },
+  "files": [
+    "bin/sidebridge-ctl",
+    "assets/logo.png",
+    "assets/preview-widget.png"
+  ],
+  "capabilities": {
+    "densities": [
+      "glyph",
+      "compact"
+    ]
+  },
+  "defaults": {
+    "host": "topbarGlyph",
+    "label": "SideBridge"
+  },
+  "dependencies": {
+    "commands": [
+      "python3",
+      "systemctl",
+      "wpctl",
+      "xdg-open",
+      "sidebridge"
+    ]
+  },
+  "metadata": {
+    "settings": []
+  }
+}

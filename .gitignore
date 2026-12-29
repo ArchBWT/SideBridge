@@ -1,0 +1,6 @@
+/target
+/dist
+tests/snapshots/
+.DS_Store
+*.swp
+*.log

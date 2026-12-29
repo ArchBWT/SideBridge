@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=SideBridge
+GenericName=Mac & Arch KVM Companion
+Comment=SideBridge made by TalArc — MacBook & Arch KVM, layout, clipboard, and Touch Bar
+Exec=/home/smith/.local/bin/sidebridge
+Icon=computer
+Terminal=false
+Categories=Utility;System;Settings;
+Keywords=kvm;lan-mouse;macos;touchbar;hyprland;
+StartupNotify=false

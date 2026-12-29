@@ -1,0 +1,33 @@
+[package]
+name = "sidebridge"
+version = "0.1.0"
+edition = "2024"
+description = "SideBridge made by TalArc — native companion pairing macOS and Arch Linux (Hyprland) over LAN"
+repository = "https://github.com/ArchBWT/SideBridge"
+license = "MIT"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true
+
+[dependencies]
+cpui = "0.3.0"
+cpui-desktop = "0.3.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+
+[dev-dependencies]
+cpui-test = "0.3.0"
+
+[package.metadata.packager]
+product-name = "SideBridge"
+identifier = "dev.talarc.sidebridge"
+description = "Pair a MacBook and Arch Linux workstation over LAN with input, layout, and Touch Bar control."
+authors = ["smith"]
+category = "Utility"
+before-packaging-command = "cargo build --release"
+
+[package.metadata.packager.macos]
+minimum-system-version = "13.0"
